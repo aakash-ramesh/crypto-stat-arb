@@ -1,0 +1,44 @@
+======================================================================
+STATISTICAL ARBITRAGE STRATEGY - PERFORMANCE REPORT
+Avellaneda & Lee (2010) - 100% Complete Implementation
+======================================================================
+
+Strategy Configuration:
+----------------------------------------------------------------------
+  Window Size (M): 240 hours
+  Number of Factors: 2
+  Valid Data Threshold: 80%
+  Mean Centering: ENABLED (Appendix A)
+  Trading Thresholds:
+    - Buy to Open: s ≤ -1.25
+    - Sell to Open: s ≥ 1.25
+    - Close Long: s ≥ -0.5
+    - Close Short: s ≤ 0.75
+
+======================================================================
+*** KEY PERFORMANCE METRICS (TASK 4c) ***
+======================================================================
+  ✓ SHARPE RATIO: 0.2149
+  ✓ MAXIMUM DRAWDOWN (MDD): -27.21%
+  ✓ TOTAL RETURN: 1.47%
+======================================================================
+
+Additional Performance Metrics:
+----------------------------------------------------------------------
+  Mean Hourly Return: 0.000847%
+  Std Hourly Return: 0.368883%
+  Annualized Return: 7.42%
+  Annualized Volatility: 34.53%
+  % Positive Hours: 50.73%
+  Best Hour: 3.4261%
+  Worst Hour: -3.5981%
+  Skewness: -0.0992
+  Kurtosis: 6.6549
+
+Trading Statistics:
+----------------------------------------------------------------------
+  Testing Period: 2021-09-26 00:00:00 to 2022-09-25 23:00:00
+  Total Hours: 8760
+  Total Trades: 17415
+  Avg Trades/Day: 47.71
+
